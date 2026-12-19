@@ -349,7 +349,7 @@ def build_now(d, calendar):
 # ─────────────────────────────── build ────────────────────────────────
 def build_build():
     items = CONTENT["build"]
-    parts = [heading(44, "build", "// 03"),
+    parts = [heading(44, "build", "// 05"),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ls ~/build</text></g>']
     x0, w, rh, gap, y = X, (FR - 36) - X, 84, 12, 118
     tcol = 262                    # title column width
@@ -383,9 +383,9 @@ CARD_H = 200
 
 def build_projects_head():
     h = 120
-    body = heading(44, "projects", "// 05") + f'''
+    body = heading(44, "projects", "// 06") + f'''
 <g class="ln" style="animation-delay:.2s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ls -l ~/projects</text></g>'''
-    return slice_svg(h, body, title="Projects", desc="Projects", text="~/projects// 05$ ls -l")
+    return slice_svg(h, body, title="Projects", desc="Projects", text="~/projects// 06$ ls -l")
 
 
 def build_card(p, side, delay):
@@ -423,7 +423,7 @@ def build_card(p, side, delay):
 # ─────────────────────────────── stack ────────────────────────────────
 def build_stack():
     STACK = CONTENT["stack"]
-    parts = [heading(44, "stack", "// 06"),
+    parts = [heading(44, "stack", "// 04"),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> scan --loadout --top-level</text></g>']
     y, rowh = 126, 40
     cw = 0.6 * 13          # char advance at 13px
@@ -446,7 +446,7 @@ def build_stack():
         parts.append("</g>")
         y += rowh + 4
     h = up40(y + 10)
-    text = "~/stack// 06$ scan --loadout --top-level›" + "".join(c + "".join(i) for c, i in STACK)
+    text = "~/stack// 04$ scan --loadout --top-level›" + "".join(c + "".join(i) for c, i in STACK)
     desc = "Tech stack. " + " ".join(f"{c}: {', '.join(i)}." for c, i in STACK)
     return slice_svg(h, "\n".join(parts), title="Tech stack", desc=desc, text=text)
 
@@ -615,7 +615,7 @@ def build_city(calendar, updated):
                        for i, t in enumerate(info) if t)
     legend = "".join(f'<rect x="{X + 52 + i*16}" y="{642}" width="11" height="11" fill="{c}"/>'
                      for i, c in enumerate(["#161b22"] + ROOFS))
-    body = heading(44, "contribution-city", "// 04") + f'''
+    body = heading(44, "contribution-city", "// 03") + f'''
 <g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> render-city --last 365d <tspan fill="#484f58"># one building per day</tspan></text></g>
 <g>{"".join(stars)}</g>
 <circle cx="{FR-80}" cy="{160}" r="40" fill="url(#moonglow)"/>
@@ -637,7 +637,7 @@ def build_city(calendar, updated):
             f"taller and brighter for busier days. {total:,} contributions"
             + (f", busiest day {busiest_d:%B} {busiest_d.day} with {busiest_n}" if busiest_n else "") + ".")
     return slice_svg(680, body, title="Contribution city", desc=desc,
-                     text="~/contribution-city// 04$ render-city --last 365d # one building per dayquietskyscraper",
+                     text="~/contribution-city// 03$ render-city --last 365d # one building per dayquietskyscraper",
                      css=css, defs=defs)
 
 

@@ -34,13 +34,14 @@ def main():
         img("links.svg", "100%"),
         "".join(f'<a href="{html.escape(l["url"], quote=True)}">{img(f"links/{l["key"]}.svg", "25%")}</a>' for l in c["links"]),
         img("now.svg", "100%"),
-        img("build.svg", "100%"),
         img("contribution-city.svg", "100%"),
+        img("stack.svg", "100%"),
+        img("build.svg", "100%"),
         img("projects.svg", "100%"),
     ]
     cards = [f'<a href="{c["portfolio"]}#projects">{img(f"card-{p["slug"]}.svg", "50%")}</a>' for p in c["projects"]]
     lines += ["".join(cards[i:i + 2]) for i in range(0, len(cards), 2)]
-    lines += [img("stack.svg", "100%"), img("career.svg", "100%"), img("footer.svg", "100%")]
+    lines += [img("career.svg", "100%"), img("footer.svg", "100%")]
     README.write_text('<p align="center">\n' + "\n".join(lines) + "\n</p>\n")
     print(f"README written ({len(lines)} rows)")
 
