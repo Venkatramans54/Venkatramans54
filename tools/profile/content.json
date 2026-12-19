@@ -1,0 +1,215 @@
+{
+  "name": "Venkatraman Sundararajan",
+  "handle": "Venkatramans54",
+  "short": "venkatraman",
+  "portfolio": "https://venkatraman.vercel.app/",
+  "header": {
+    "bar_left": "SYS://HACKERRANK // NODE:VENKAT",
+    "bar_right": "ONLINE · BANGALORE · IST",
+    "lines": [
+      "Venkatraman Sundararajan · Lead SDET @ HackerRank · 8+ years",
+      "AI Agents Evaluation · CI/CD & Test infrastructure · Quality Platforms · Developer Productivity · Accessibility"
+    ],
+    "summary": "Lead SDET at HackerRank building AI quality platforms: self-service LLM and agent evaluation, AI-driven test generation, accessibility engineering, and reliable test infrastructure."
+  },
+  "links": [
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "sub": "connect",
+      "url": "https://www.linkedin.com/in/venkatraman-sundararajan-971870148/"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "sub": "@Venkatramans54",
+      "url": "https://github.com/Venkatramans54"
+    },
+    {
+      "key": "globe",
+      "label": "Portfolio",
+      "sub": "venkatraman.vercel.app",
+      "url": "https://venkatraman.vercel.app/"
+    },
+    {
+      "key": "file",
+      "label": "Resume",
+      "sub": "view resume",
+      "url": "https://drive.google.com/file/d/1gresuXMnNgHNaBIFKTqnbqgS_Caps0gC/view?usp=drive_link"
+    }
+  ],
+  "now": [
+    "evolving the AI Agents Evaluation Platform",
+    "setting up Quality Infrastructure and Platforms",
+    "leading the Web Accessibility Certification Program"
+  ],
+  "projects": [
+    {
+      "slug": "eval-platform",
+      "name": "AI Agent Eval Platform",
+      "tag": "1,000+ RUNS",
+      "tagc": "green",
+      "stack": "Next.js · Python · SQS · LLM-as-Judge",
+      "desc": "Self-service platform that scores AI agents with parallel multi-turn simulations. Teams onboard with no platform code."
+    },
+    {
+      "slug": "e2e-generation",
+      "name": "AI E2E Test Generation",
+      "tag": "65% LESS AUTHORING",
+      "tagc": "green",
+      "stack": "TypeScript · Playwright · BDD · Generative AI",
+      "desc": "Generates structured E2E scenarios and feeds them into shared BDD workflows, adopted across multiple squads."
+    },
+    {
+      "slug": "visual-testing",
+      "name": "AI Visual Testing",
+      "tag": "80% LESS INSPECTION",
+      "tagc": "green",
+      "stack": "Multimodal AI · Image Comparison · AWS S3",
+      "desc": "Pairs pixel-level diffs with multimodal AI to tell real UI regressions from expected content changes."
+    },
+    {
+      "slug": "failure-triage",
+      "name": "AI Failure Triage",
+      "tag": "REGRESSION STABILITY",
+      "tagc": "magenta",
+      "stack": "Jenkins · GitHub Actions · Kibana · AI Triage",
+      "desc": "Sorts regression failures into automation, infrastructure and application causes so teams find the real problem faster."
+    },
+    {
+      "slug": "accessibility",
+      "name": "Accessibility Program",
+      "tag": "500+ VIOLATIONS RESOLVED",
+      "tagc": "green",
+      "stack": "WCAG 2.2 AA · axe-core · VoiceOver · Kibana",
+      "desc": "Product-wide program with tracking dashboards, working toward WCAG 2.2 AA, EN 301 549 and Section 508."
+    },
+    {
+      "slug": "portfolio",
+      "name": "More on the portfolio",
+      "tag": "PORTFOLIO",
+      "tagc": "magenta",
+      "stack": "venkatraman.vercel.app",
+      "desc": "Case studies, architecture flows and the full experience timeline."
+    }
+  ],
+  "stack": [
+    [
+      "ai-quality",
+      [
+        "LLM Evaluation",
+        "LLM-as-Judge",
+        "Promptfoo",
+        "AI Test Generation",
+        "Agentic Workflows",
+        "Multi-Model Benchmarking",
+        "Claude Code",
+        "Codex"
+      ]
+    ],
+    [
+      "languages",
+      [
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "Groovy",
+        "Python",
+        "Next.js"
+      ]
+    ],
+    [
+      "quality-eng",
+      [
+        "Playwright",
+        "Selenium",
+        "K6",
+        "BDD",
+        "API Testing",
+        "Visual Regression",
+        "Cross-Browser Testing"
+      ]
+    ],
+    [
+      "platform",
+      [
+        "Jenkins",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "CI/CD Architecture",
+        "LaunchDarkly"
+      ]
+    ],
+    [
+      "observability",
+      [
+        "Kibana",
+        "CloudWatch",
+        "Flakiness Detection",
+        "Failure Triage"
+      ]
+    ],
+    [
+      "accessibility",
+      [
+        "WCAG 2.2 AA",
+        "EN 301 549",
+        "Section 508",
+        "axe-core",
+        "VoiceOver"
+      ]
+    ]
+  ],
+  "career": [
+    {
+      "start": "2022-02",
+      "end": null,
+      "title": "Lead SDET",
+      "org": "HackerRank"
+    },
+    {
+      "start": "2021-06",
+      "end": "2022-02",
+      "title": "Automation Analyst",
+      "org": "Optisol"
+    },
+    {
+      "start": "2018-12",
+      "end": "2021-06",
+      "title": "Test Engineer",
+      "org": "Infosys"
+    },
+    {
+      "start": "2013",
+      "end": "2018",
+      "title": "Masters in Software Systems",
+      "org": "Sri Krishna Arts & Science College",
+      "edu": true
+    }
+  ],
+  "build": [
+    {
+      "title": "Quality Engineering Platforms",
+      "desc": "Systems that automate testing, improve reliability, and give engineering teams better visibility into product quality."
+    },
+    {
+      "title": "AI Evaluation & Testing",
+      "desc": "Platforms for AI model evaluation, Conversational Agents, AI-powered test generation, and Intelligent Validation."
+    },
+    {
+      "title": "Engineering Infrastructure",
+      "desc": "CI/CD pipelines, Kubernetes environments, AWS resources, and Test Infrastructure that keep engineering workflows reliable."
+    },
+    {
+      "title": "Product Quality & Engineering Health",
+      "desc": "Accessibility, Feature Flag Governance, and initiatives that improve long-term product quality."
+    },
+    {
+      "title": "Developer Productivity",
+      "desc": "Tools and automation that reduce repetitive work and help engineers move faster with confidence."
+    }
+  ]
+}
